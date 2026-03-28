@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: '/api',
+  baseURL: 'https://todo-mern-api.onrender.com/api',
 });
 
 // Automatically attach JWT token to every request
