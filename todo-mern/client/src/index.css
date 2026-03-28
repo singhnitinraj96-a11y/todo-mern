@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Righteous&display=swap');
+
+:root {
+  --primary: #FF6B6B;
+  --secondary: #4ECDC4;
+  --accent: #FFE66D;
+  --purple: #A855F7;
+  --blue: #3B82F6;
+  --green: #10B981;
+  --orange: #F97316;
+  --bg: #F0F4FF;
+  --white: #FFFFFF;
+  --text: #1E1B4B;
+  --text-light: #6B7280;
+  --border: #E5E7EB;
+  --shadow: 0 4px 24px rgba(99, 102, 241, 0.12);
+  --shadow-lg: 0 12px 40px rgba(99, 102, 241, 0.2);
+  --radius: 16px;
+  --radius-sm: 10px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Nunito', sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  background-image:
+    radial-gradient(circle at 20% 20%, rgba(255, 107, 107, 0.08) 0%, transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(78, 205, 196, 0.08) 0%, transparent 50%),
+    radial-gradient(circle at 60% 10%, rgba(168, 85, 247, 0.06) 0%, transparent 40%);
+}
+
+button {
+  cursor: pointer;
+  font-family: 'Nunito', sans-serif;
+}
+
+input, textarea {
+  font-family: 'Nunito', sans-serif;
+}
+
+.page-enter {
+  animation: fadeSlideIn 0.4s ease forwards;
+}
+
+@keyframes fadeSlideIn {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
